@@ -1,3 +1,11 @@
+#### v1.2.7:
+  * added: support for Synology Downloadstation
+  * fixed: support for qBittorrent >= v3.2
+  * fixed: download button form detection
+
+#### v1.2.6:
+  * fixed: some things, i don't remember
+
 #### v1.2.5:
   * added: support for Hadouken and nodejs-rtorrent
   * fixed: a minor uTorrent api difference that broke tribler's support
