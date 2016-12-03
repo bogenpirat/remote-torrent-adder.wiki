@@ -1,3 +1,6 @@
+#### v1.2.8:
+  * fixed: modal label/directory selection that broke some websites, cf. [#176](/bogenpirat/remote-torrent-adder/issues/176) & [#178](/bogenpirat/remote-torrent-adder/issues/178))
+
 #### v1.2.7:
   * added: support for Synology Downloadstation
   * fixed: support for qBittorrent >= v3.2
