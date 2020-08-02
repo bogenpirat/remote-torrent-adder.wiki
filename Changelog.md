@@ -1,3 +1,6 @@
+### more recent changes
+  * please check out the commit messages in the `Code` section.
+
 #### v1.2.8:
   * fixed: modal label/directory selection that broke some websites, cf. [#176](/bogenpirat/remote-torrent-adder/issues/176) & [#178](/bogenpirat/remote-torrent-adder/issues/178))
 
